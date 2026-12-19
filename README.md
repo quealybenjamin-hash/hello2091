@@ -6,8 +6,8 @@ It shows one short message in the main menu. You can turn the message off in the
 
 ## Download
 
-- Windows and Android (one file): [ben.hello2091.geode](https://github.com/quealybenjamin-hash/hello2091/releases/download/v1.0.0/ben.hello2091.geode)
-- Android 64-bit only (small file): [ben.hello2091-android64.geode](https://github.com/quealybenjamin-hash/hello2091/releases/download/v1.0.0/ben.hello2091-android64.geode)
+- Windows and Android (one file): [ben.hello2091.geode](https://hello-2091-mod-hub-s1klpn.freebuff.site/ben.hello2091.geode)
+- Android 64-bit only (small file): [ben.hello2091-android64.geode](https://hello-2091-mod-hub-s1klpn.freebuff.site/ben.hello2091-android64.geode)
 
 Mod page: https://hello-2091-mod-hub-s1klpn.freebuff.site
 
