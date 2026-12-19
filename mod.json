@@ -1,0 +1,28 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "ben.hello2091",
+	"name": "Hello 2091",
+	"version": "v1.0.0",
+	"developer": "Ben",
+	"description": "A small mod for Geometry Dash 2.2091. It shows one short message in the main menu.",
+	"links": {
+		"source": "https://github.com/quealybenjamin-hash/hello2091",
+		"homepage": "https://hello-2091-mod-hub-s1klpn.freebuff.site"
+	},
+	"tags": [
+		"offline",
+		"interface"
+	],
+	"settings": {
+		"show-toast": {
+			"type": "bool",
+			"name": "Show message",
+			"description": "Show the message in the main menu.",
+			"default": true
+		}
+	}
+}
